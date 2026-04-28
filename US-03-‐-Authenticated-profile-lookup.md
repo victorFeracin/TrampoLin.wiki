@@ -16,4 +16,4 @@ As an authenticated user, I want to view my own profile information so that I ca
 
 * API returns Status 200 OK and the profile data on successful request.
 
-* API returns Status 401 Unauthorized for missing, invalid or expired token.
+* API returns Status 401 Unauthorized for missing or invalid token.
