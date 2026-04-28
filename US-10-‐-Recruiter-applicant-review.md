@@ -12,6 +12,8 @@ As a recruiter, I want to view applicants for jobs I created so that I can revie
 
 * Response includes candidate information and application metadata.
 
+* The endpoint must support basic pagination using query parameters (page and limit).
+
 * API returns Status 200 OK and the response must contain a list of applications containing: id, candidate(id, name, email), resumeUrl, appliedAt.
 
 * API returns Status 200 OK and the response must contain an empty list if the job does not have any applications.
