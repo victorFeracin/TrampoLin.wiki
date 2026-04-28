@@ -1,25 +1,27 @@
-## Summary
-As a new user, I want to register as either recruiter or candidate so that I can access the API with the correct profile.
+## ## Summary
+As a registered user, I want to log in and receive authentication credentials so that I can access protected routes.
 
-## Acceptance Criteria
-* The registration route is POST /auth/register
+## ## Acceptance Criteria
+* * The authentication route is POST /auth/login
 
-* User can register with name, email, password, and role as required fields.
+* * User can authenticate with valid email and password.
 
-* Fields cannot be null, empty or contain blank spaces.
+* * Both email and password fields are required
 
-* Password must be stored securely as a hash code and never returned in API responses.
+* * Invalid credentials return an authentication error.
 
-* Email must be unique.
+* * Protected endpoints reject missing or invalid tokens.
 
-* Email must follow a valid format.
+* * API returns Status 200 OK and a valid JWT Bearer Token on successful login.
 
-* Password is stored securely in hashed form.
+* * API returns Status 400 Bad Request for missing, null, blank, empty or invalid email format.
 
-* Role is restricted to recruiter or candidate.
+* * API returns Status 401 Unauthorized for invalid email and/or password credentials with the generic message “Invalid credentials”.
 
-* API returns status 201 Created in case of success, with the created user data excluding password.
+* * * Role is restricted to recruiter or candidate.
 
-* API returns status 400 Bad Request for invalid or missing fields.
+* * * API returns status 201 Created in case of success, with the created user data excluding password.
 
-* API returns status 409 Conflict in case of attempted registration with duplicated email
+* * * API returns status 400 Bad Request for invalid or missing fields.
+
+* * * API returns status 409 Conflict in case of attempted registration with duplicated email
