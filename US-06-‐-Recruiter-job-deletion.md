@@ -4,7 +4,7 @@ As a recruiter, I want to delete my own job postings so that I can remove listin
 ## Acceptance Criteria
 * The recruiter job deletion route is DELETE /jobs/:id
 
-* Only users with role recruiter can create jobs.
+* Only users with role recruiter can delete jobs.
 
 * Users with role candidate must not be able to send the request.
 
