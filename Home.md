@@ -1,1 +1,1 @@
-In this Wiki, you are going to find the user stories created to specify the API rules. Each one of them is divided by their respective endpoint.
+In this Wiki, you are going to find the user stories created to specify the API rules. Each one of them is divided by their respective endpoint. You will find the Adapted Test Plan (based on ISO/IEC/IEEE 29119-3) as well, derived from the User Stories and the OpenAPI Contract.
